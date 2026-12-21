@@ -3,7 +3,7 @@ name = "daskonverter"
 version = "0.1.0"
 description = "Convert big files from one format to another"
 authors = ["M. Eren Akbiyik <erenakbiyik@gmail.com>"]
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 
 [tool.poetry.dependencies]
 python = "^3.7.1"

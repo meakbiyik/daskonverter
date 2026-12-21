@@ -2,7 +2,10 @@
 
 <!-- badges: start -->
 [![Python package](https://github.com/meakbiyik/daskonverter/actions/workflows/Python-package.yaml/badge.svg)](https://github.com/meakbiyik/daskonverter/actions/workflows/Python-package.yaml)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 <!-- badges: end -->
+
+[MITNC-1.0](LICENSE) applies only to Eren Akbiyik's solely authored contributions. Other contributors' work, coauthored work and separately licensed material remain under their prior terms. Earlier grants are unchanged.
 
 A small python package to convert big files from one format to another, even for remote files.
 
